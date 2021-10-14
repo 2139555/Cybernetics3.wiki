@@ -1,7 +1,7 @@
 ## Description of High Level Sections:
 1. The diagram below shows a high level description of the event-based architecture of our Wits e-learning platform. In the diagram, we have two actors who trigger events; one being the student and the other being the lecturer/instructor.
 
-![](https://raw.githubusercontent.com/2139555/Cybernetics3master/Viewpoints/High%20Level%20Description.drawio.png)
+![](https://raw.githubusercontent.com/2139555/Cybernetics3/master/Viewpoints/High%20Level%20Description.drawio.png)
 
 
 ## Description of Viewpoints:
